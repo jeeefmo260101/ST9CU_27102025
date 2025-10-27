@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Pengelolaan ASN (Sesi 7)</title>
+    <!-- Load Tailwind CSS untuk styling utilitas -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons untuk gaya visual yang bersih -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Mengatur font agar terlihat lebih profesional dan modern */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Latar belakang abu-abu muda */
+        }
+        /* Warna BPS yang khas */
+        .bps-blue-dark {
+            background-color: #004e92;
+        }
+        .bps-blue-light {
+            color: #007bff;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0, 78, 146, 0.15); /* Shadow berbasis warna BPS */
+        }
+        .icon-box {
+            /* Gradien cerah baru (Kuning Keemasan ke Hijau) untuk menarik perhatian */
+            background: linear-gradient(135deg, #facc15 0%, #10b981 100%); 
+            padding: 1rem;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center; 
+            justify-content: center; 
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.5);
+            width: 4rem;
+            height: 4rem;
+        }
+        /* Responsive padding untuk konten */
+        .content-section {
+            padding: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .content-section {
+                padding: 2.5rem;
+            }
+        }
+        /* Gaya baru untuk poin-poin penting */
+        .key-point {
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .key-point:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        .alert-info {
+            background-color: #ecfdf5; /* Hijau muda sangat pucat */
+            color: #065f46; /* Hijau gelap */
+            border-left: 4px solid #34d399; /* Hijau cerah */
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4 md:p-8">
+
+    <!-- Kontainer Utama Presentasi (Selalu Responsif dan Terpusat) -->
+    <div class="w-full max-w-4xl bg-white rounded-xl card-shadow overflow-hidden mb-8">
+
+        <!-- Header: Warna BPS dan Judul -->
+        <header class="bps-blue-dark text-white p-6 md:p-8 rounded-t-xl">
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-1">
+                ⭐ Modul Pengelolaan ASN
+            </h1>
+            <p class="text-lg font-light opacity-90">
+                Fokus Manajemen Talenta, Tugas Belajar, dan Regulasi Cuti | BPS Provinsi Sumatera Utara
+            </p>
+        </header>
+
+        <!-- Bagian Konten 1: Manajemen Talenta (Keputusan Kepala BKN No. 411/2025) -->
+        <section class="content-section border-b border-gray-100">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="sparkles" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800 mt-1">1. Kinerja Penguat & Konversi Nilai</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Poin Kunci 1: Komponen Kinerja Penguat -->
+                <div class="key-point p-4 bg-yellow-50 border-l-4 border-yellow-500">
+                    <h3 class="text-xl font-semibold text-yellow-700 flex items-center mb-1">
+                        <i data-lucide="user-check" class="w-5 h-5 mr-2"></i> 3 Indikator Kinerja Penguat
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        Komponen Kinerja Penguat terdiri dari Penghargaan, Penugasan dalam Tim Kerja, dan **Umpan Balik Kinerja 360 derajat**.
+                    </p>
+                </div>
+
+                <!-- Poin Kunci 2: Konversi Predikat Kinerja 'Sangat Baik' -->
+                <div class="key-point p-4 bg-lime-50 border-l-4 border-lime-500">
+                    <h3 class="text-xl font-semibold text-lime-700 flex items-center mb-1">
+                        <i data-lucide="trending-up" class="w-5 h-5 mr-2"></i> Konversi Nilai Predikat
+                    </h3>
+                    <p class="text-gray-700">
+                        Predikat kinerja **'Sangat Baik'** dikonversikan menjadi nilai **100**.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Konten 2: Tugas Belajar Lanjutan (Peraturan BPS No. 1/2025) -->
+        <section class="content-section border-b border-gray-100">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="shield-half" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800 mt-1">2. Perlindungan & Penghentian Tugas Belajar</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Poin Kunci 3: Kelanjutan Tugas Belajar Setelah Pemeriksaan Pidana -->
+                <div class="key-point p-4 bg-cyan-50 border-l-4 border-cyan-500">
+                    <h3 class="text-xl font-semibold text-cyan-700 flex items-center mb-1">
+                        <i data-lucide="undo" class="w-5 h-5 mr-2"></i> Status Bersih & Melanjutkan
+                    </h3>
+                    <p class="text-gray-700">
+                        Jika PNS yang sedang dalam proses pemeriksaan atas dugaan tindak pidana **dinyatakan tidak bersalah**, ia **Ya, dapat melanjutkan** Tugas Belajar.
+                    </p>
+                </div>
+
+                <!-- Poin Kunci 4: Alasan Penghentian Tugas Belajar -->
+                <div class="key-point p-4 bg-red-50 border-l-4 border-red-500">
+                    <h3 class="text-xl font-semibold text-red-700 flex items-center mb-1">
+                        <i data-lucide="alert-triangle" class="w-5 h-5 mr-2"></i> Alasan Penghentian TB
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        Alasan penghentian pemberian Tugas Belajar adalah: **Semua jawaban benar** (termasuk pemalsuan dokumen/melawan hukum, PNS tidak sehat jasmani/rohani, dan PNS dijatuhi hukuman disiplin tingkat sedang/berat).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Konten 3: Regulasi Cuti (Peraturan BKN No. 7/2021) -->
+        <section class="content-section">
+            <div class="flex items-start mb-6">
+                <div class="icon-box mr-4 flex-shrink-0">
+                    <i data-lucide="file-check" class="w-8 h-8 text-white"></i>
+                </div>
+                <h2 class="2xl font-bold text-gray-800 mt-1">3. Regulasi Cuti Terbaru</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 gap-4">
+                <!-- Poin Kunci 5: Nomor Peraturan BKN Perubahan Cuti -->
+                <div class="key-point p-4 bg-green-50 border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-green-700 flex items-center mb-1">
+                        <i data-lucide="scroll" class="w-5 h-5 mr-2"></i> Perubahan Tata Cara Cuti
+                    </h3>
+                    <p class="text-gray-700 font-bold text-lg">
+                        Perubahan Peraturan BKN No. 24 Tahun 2017 tentang Tata Cara Pemberian Cuti PNS diatur dalam Peraturan BKN No. 7 Tahun **2021**.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Catatan Penting -->
+            <div class="mt-6 alert-info flex items-start">
+                <i data-lucide="info" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+                <p class="text-sm">
+                    **Penting:** Pahami komponen Kinerja Penguat sebagai bagian dari Manajemen Talenta. Pastikan kondisi Tugas Belajar Anda selalu memenuhi syarat untuk menghindari penghentian.
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer yang Diperbarui -->
+        <footer class="text-center p-4 border-t border-gray-200 text-sm text-gray-500 bg-gray-50 rounded-b-xl">
+            <p>Pahami Regulasi, Tingkatkan Kompetensi. &copy; 2025 Tim Pengembangan Kompetensi BPS Provinsi Sumatera Utara</p>
+        </footer>
+
+    </div>
+
+    <!-- Script untuk inisialisasi ikon Lucide -->
+    <script>
+        // Memastikan ikon Lucide dirender setelah DOM dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof lucide !== 'undefined' && lucide.createIcons) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
